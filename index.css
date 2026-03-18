@@ -1,0 +1,50 @@
+body{
+    background-color:#e8e6b2;
+}
+.container{
+    width:855px;
+    height:255px;
+    margin: auto;
+    padding-top:5px;
+    background-color:#c1c1c1;
+}
+.keyBoard{
+    float:left;
+    width:80px;
+    height:80px;
+    margin-left:5px;
+    margin-bottom:5px;
+    line-height:80px;
+    text-align:center;
+    background-color:#dcdcdc;
+}
+.clear-left{
+    clear:left;
+}
+.select{
+    background-color:#8a8a8a;
+}
+.unSelect{
+    background-color:#dcdcdc;
+}
+.keyText{
+    width:80px;
+    height:80px;
+    line-height:80px;
+    margin:auto;
+    text-align: center;
+    font-size:48px;
+    color:#fff;
+    text-shadow:0 0 5px #fff,
+                0 0 10px #fff,
+                0 0 15px #fff,
+                0 0 20px #228DFF,
+                0 0 35px #228DFF,
+                0 0 40px #228DFF,
+                0 0 50px #228DFF,
+                0 0 75px #228DFF;
+}
+.score{
+    text-align: center;
+    color:#f00;
+}
